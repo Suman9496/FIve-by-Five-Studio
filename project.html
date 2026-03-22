@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>five by five | Project</title>
+  <meta name="description" content="Project detail page with large images, clean layout, and motion-based transitions." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+</head>
+<body class="page-project">
+  <header class="site-header">
+    <a class="logo" href="index.html">five by five</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="work.html" class="nav-link">Work</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="burger"></span>
+    </button>
+  </header>
+
+  <main class="site-main">
+    <section class="project-details">
+      <div class="container">
+        <a class="back-link" href="work.html">← Back to work</a>
+        <div class="project-grid">
+          <div class="project-hero">
+            <img src="https://picsum.photos/seed/portfolio1/1200/700" alt="Project hero image" />
+          </div>
+          <div class="project-body">
+            <h2>Project title</h2>
+            <p class="project-description">Project description will appear here after selecting a project.</p>
+
+            <div class="project-meta">
+              <div class="meta-item meta-year">
+                <h4>Year</h4>
+                <p>2025</p>
+              </div>
+              <div class="meta-item meta-role">
+                <h4>Role</h4>
+                <p>Designer</p>
+              </div>
+              <div class="meta-item meta-stack">
+                <h4>Stack</h4>
+                <ul class="stack-list">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p class="footer-branding">five by five</p>
+      <p class="footer-note">Powered by GSAP animation and semantic HTML.</p>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

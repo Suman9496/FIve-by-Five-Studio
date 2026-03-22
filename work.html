@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>five by five | Work</title>
+  <meta name="description" content="Browse the portfolio of projects built with dark UI, responsive layouts, and smooth GSAP animations." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+</head>
+<body class="page-work">
+  <header class="site-header">
+    <a class="logo" href="index.html">five by five</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="work.html" class="nav-link active">Work</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="burger"></span>
+    </button>
+  </header>
+
+  <main class="site-main">
+    <section class="work-hero">
+      <div class="container">
+        <h1>Work</h1>
+        <p>Explore a curated collection of projects that blend clean UI with thoughtful motion. Tap any card to see more details.</p>
+      </div>
+    </section>
+
+    <section class="project-details">
+      <div class="container project-grid">
+        <article class="project-card" data-project="1">
+          <div class="project-thumb">
+            <img src="https://picsum.photos/seed/portfolio1/1000/600" alt="Minimal dashboard project" />
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Minimal Dashboard</h3>
+            <p class="project-description">A clean analytics UI built for clarity and speed.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="2">
+          <div class="project-thumb">
+            <img src="https://picsum.photos/seed/portfolio2/1000/600" alt="Mobile banking app" />
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Mobile Banking</h3>
+            <p class="project-description">A mobile-first banking experience with accessible flows.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="3">
+          <div class="project-thumb">
+            <img src="https://picsum.photos/seed/portfolio3/1000/600" alt="Studio landing page" />
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Studio Landing</h3>
+            <p class="project-description">A landing page engineered for high conversion and fast load times.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p class="footer-branding">five by five</p>
+      <p class="footer-note">Made with HTML, CSS, JavaScript and GSAP.</p>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

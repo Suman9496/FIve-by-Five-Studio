@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>five by five | Studio</title>
+  <meta name="description" content="A modern creative studio homepage built with dark UI, responsive layout, and GSAP-powered animation." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero">five by five.</a>
+
+      <nav class="nav-pill" aria-label="Primary navigation">
+        <a class="pill-item active" href="#work" role="tab">WORK</a>
+        <a class="pill-item" href="#about" role="tab">ABOUT</a>
+        <a class="pill-item" href="#services" role="tab">IDEOLOGY</a>
+        <a class="pill-item" href="#contact" role="tab">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <!-- SECTION 1: HERO -->
+    <section id="hero" class="hero" aria-label="Hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <aside class="hero-copy hero-copy--left" data-anim="slide-left">
+          <h1>This is where brands start and find clarity.</h1>
+        </aside>
+
+        <aside class="hero-copy hero-copy--right" data-anim="slide-right">
+          <p>Everything it takes — from insight to impact.</p>
+        </aside>
+
+        <div class="hero-scroll" aria-hidden="true" data-anim="fade-up">
+          <span class="scroll-text">SCROLL DOWN</span>
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: WORK SHOWCASE -->
+    <section id="work" class="section work" aria-label="Work showcase">
+      <div class="container">
+        <h2 class="section-title">Strategic Brand Thinkers. Designers with Intent.</h2>
+
+        <div class="work-grid" data-anim="stagger-cards">
+          <a class="work-card work-card--medium" href="#" aria-label="View Minimal Identity project">
+            <div class="card-bg" style="background-image: url('https://picsum.photos/seed/studio1/1100/900');"></div>
+            <div class="card-meta">
+              <h3>Minimal Identity</h3>
+              <p>Clean brand system with modern geometry.</p>
+            </div>
+            <button class="card-cta" aria-label="Open project">+</button>
+          </a>
+
+          <a class="work-card work-card--large" href="#" aria-label="View Digital Campaign project">
+            <div class="card-bg" style="background-image: url('https://picsum.photos/seed/studio2/1400/900');"></div>
+            <div class="card-meta">
+              <h3>Digital Campaign</h3>
+              <p>Bold storytelling with motion-first execution.</p>
+            </div>
+            <button class="card-cta" aria-label="Open project">+</button>
+          </a>
+
+          <div class="work-stack">
+            <a class="work-card work-card--small" href="#" aria-label="View App Interface project">
+              <div class="card-bg" style="background-image: url('https://picsum.photos/seed/studio3/800/700');"></div>
+              <div class="card-meta">
+                <h3>App Interface</h3>
+                <p>Interaction-first layouts for mobile-first audiences.</p>
+              </div>
+              <button class="card-cta" aria-label="Open project">+</button>
+            </a>
+
+            <a class="work-card work-card--small" href="#" aria-label="View Brand Workshop project">
+              <div class="card-bg" style="background-image: url('https://picsum.photos/seed/studio4/800/700');"></div>
+              <div class="card-meta">
+                <h3>Brand Workshop</h3>
+                <p>Collaborative sessions that uncover voice and vision.</p>
+              </div>
+              <button class="card-cta" aria-label="Open project">+</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ABOUT TEXT + CTA -->
+    <section id="about" class="section about" aria-label="About">
+      <div class="container about-inner" data-anim="fade-up">
+        <p class="about-text">
+          Five by Five is a strategic brand design studio built for founders and teams who value depth, clarity, and craft. We build thoughtful identities and digital experiences with intention, and every decision is guided by a simple question: does this help the brand be more human?
+        </p>
+
+        <a class="btn secondary" href="#contact">Let’s talk</a>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SERVICES -->
+    <section id="services" class="section services" aria-label="What we do">
+      <div class="container services-grid">
+        <div class="services-list" data-anim="slide-left">
+          <h2 class="section-title">What we do</h2>
+          <ul class="services-items">
+            <li class="service-item" data-service="brand">
+              <h3>Strategic Brand Design</h3>
+            </li>
+            <li class="service-item" data-service="campaign">
+              <h3>Creative Campaigns &amp; Content</h3>
+            </li>
+            <li class="service-item" data-service="digital">
+              <h3>Digital Experience &amp; Interaction</h3>
+            </li>
+            <li class="service-item" data-service="ai">
+              <h3>AI-Augmented Ideation</h3>
+            </li>
+          </ul>
+        </div>
+
+        <div class="services-details" data-anim="slide-right">
+          <article class="service-detail" data-service="brand">
+            <p>We build brand systems that scale — from visual identity to voice, ensuring every touchpoint feels consistent and intentional.</p>
+          </article>
+          <article class="service-detail" data-service="campaign" hidden>
+            <p>Our campaign work combines storytelling, motion, and design systems to bring narratives to life across platforms.</p>
+          </article>
+          <article class="service-detail" data-service="digital" hidden>
+            <p>We craft experiences that feel effortless — with interfaces that breathe, respond, and guide users forward.</p>
+          </article>
+          <article class="service-detail" data-service="ai" hidden>
+            <p>We harness emerging tools to accelerate ideation, generate concepts, and explore new creative directions faster.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: VALUE + CIRCLE -->
+    <section id="value" class="section value" aria-label="Value">
+      <div class="container value-top" data-anim="fade-up">
+        <div class="value-header">
+          <h2>For founders and teams who value depth, clarity, and craft.</h2>
+          <a class="btn" href="#contact">Explore Engagements</a>
+        </div>
+
+        <div class="value-grid">
+          <div class="value-card">
+            <h3>Design with intention</h3>
+            <p>Every layout, color, and interaction supports the brand story — never an afterthought.</p>
+          </div>
+          <div class="value-card">
+            <h3>Simplicity with purpose</h3>
+            <p>We remove noise and focus on what truly creates impact for your audience.</p>
+          </div>
+          <div class="value-card">
+            <h3>Long‑term value</h3>
+            <p>We design systems that grow with your business, not visual fads that fade fast.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="value-circle-wrap" data-anim="scale-circle">
+        <div class="value-circle">
+          <p class="circle-text">We don’t do everything. But what we do, we do well.</p>
+          <a class="btn" href="#contact">Work together</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FOOTER -->
+    <footer id="contact" class="footer" aria-label="Footer">
+      <div class="footer-top" aria-hidden="true"></div>
+
+      <div class="container footer-grid">
+        <div class="footer-col footer-col--left">
+          <p class="footer-quote">Proudly small. Frequently bold. Occasionally brilliant. Always human.</p>
+        </div>
+
+        <div class="footer-col footer-col--mid">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="#about">ABOUT</a>
+            <a href="#work">WORK</a>
+            <a href="#services">IDEOLOGY</a>
+          </nav>
+        </div>
+
+        <div class="footer-col footer-col--right">
+          <div class="social">
+            <a class="social-link" href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a class="social-link" href="#" aria-label="Instagram">Instagram</a>
+          </div>
+          <a class="btn footer-cta" href="#contact">Begin here →</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-fade">five by five</p>
+        <p class="footer-note">Built with curiosity &amp; clarity</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
